@@ -19,10 +19,10 @@ De bron staat in de game-repository in `website/`. De publieke repository is een
 | `support.html`, `support-nl.html` | Contact en veelgestelde vragen, Engels en Nederlands |
 | `404.html` | "Out of bounds"-pagina voor adressen die niet bestaan |
 | `assets/css/site.css` | Alle opmaak (kleuren bovenin bij `:root`) |
-| `assets/js/site.js` | Taalwissel, App Store-knop, video's, screenshotgalerij |
+| `assets/js/site.js` | Taalwissel (teksten, beelden en alt-teksten), App Store-knop, screenshotgalerij; de videobediening staat er nog in maar de pagina gebruikt nu geen video |
 | `assets/fonts/` | Big Shoulders Display en Manrope (SIL Open Font License, zie `OFL.txt`), zelf gehost, alleen Latijnse tekens |
-| `assets/img/`, `assets/shots/en|nl/` | Beelden uit het spel (WebP), app-icoon, deelafbeelding `og-image.jpg` (1200 × 630) |
-| `assets/video/` | Achtergrondvideo (hole 4, drive) en de staande hole-in-one-clip |
+| `assets/img/`, `assets/shots/en|nl/` | Beelden uit het spel (WebP), app-icoon, deelafbeelding `og-image-v5.jpg` (1200 × 630). De pagina gebruikt de `v5-*`-beelden: echte, onbewerkte spelschermen, gemaakt met `tools/website/make_shots_v5.py`. De oudere beelden (versie van oktober 2026) staan er nog, maar worden op de homepage en supportpagina's niet meer gebruikt |
+| `assets/video/` | Video's van de versie van oktober 2026 (achtergrondvideo en hoogtepuntclip); nu niet meer gebruikt |
 | `check_site.py` | Controleert links, beelden, HTML en de totale grootte |
 
 ## De App Store-knop omzetten
@@ -53,8 +53,10 @@ ongewijzigd, en gebruik hem pas als de app live is. Apple wil dat de badge allee
 4. Publiceer: `tools/website/publish.sh "Korte omschrijving"`. Het script draait de controle, kopieert `website/` naar de
    publieke repository en pusht. GitHub Pages is meestal binnen een minuut bijgewerkt.
 
-Nieuwe screenshots of beelden: zet ze als WebP in `assets/` (breedte 1600 en 800 px, kwaliteit ongeveer 78) en houd de
-hele site onder 25 MB. Video's: H.264 zonder geluid, `-movflags +faststart`, liefst onder 4 MB.
+Nieuwe screenshots: leg de schermen vast in `art-source/app-store/screenshots-v5/raw/` en draai
+`/usr/bin/python3 tools/website/make_shots_v5.py`. Dat zet ze als WebP in `assets/shots/en|nl/` (breedte 1600 en 800 px,
+kwaliteit 78) en maakt de deelafbeelding opnieuw; een scherm dat nog ontbreekt slaat het over en meldt het. Andere beelden:
+zelfde formaat, en houd de hele site onder 25 MB. Video's: H.264 zonder geluid, `-movflags +faststart`, liefst onder 4 MB.
 
 ## Later een eigen domein (bijvoorbeeld goldenhourgolf.nl of golf.ai-adviesbureau.nl)
 

@@ -224,6 +224,30 @@ h3 { font-size: clamp(26px, 3vw, 32px); line-height: 1.05; }
   .hero-tools { left: auto; right: var(--gutter); top: 84px; bottom: auto; }
 }
 
+/* Story hero: the opening scene as text, beside a real game screen (no background video) */
+.hero.hero-story {
+  align-items: center;
+  padding: 116px 0 clamp(40px, 7vh, 80px);
+  background:
+    radial-gradient(ellipse 60% 55% at 80% 34%, rgba(242, 178, 72, 0.17) 0%, rgba(242, 178, 72, 0) 70%),
+    linear-gradient(180deg, #16291e 0%, var(--bg) 78%);
+}
+.hero.hero-story::after { display: none; }
+.hero-story .hero-inner {
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1.25fr); gap: clamp(28px, 4.5vw, 64px);
+  align-items: center; justify-items: stretch; text-align: left;
+}
+.hero-story h1 { font-size: clamp(46px, 5.8vw, 84px); text-shadow: none; }
+.hero-story .lead { max-width: 30em; }
+.hero-story .cta-row { justify-content: flex-start; }
+.hero-story .eyebrow::after { display: none; }
+.hero-story .eyebrow::before { display: block; }
+.hero-shot .shot { box-shadow: 0 30px 80px rgba(0, 0, 0, 0.5), 0 0 0 1px rgba(242, 178, 72, 0.35); }
+@media (max-width: 960px) {
+  .hero.hero-story { min-height: 0; padding-top: 104px; }
+  .hero-story .hero-inner { grid-template-columns: minmax(0, 1fr); }
+}
+
 /* Facts strip */
 .facts {
   border-top: 1px solid var(--line); border-bottom: 1px solid var(--line);
@@ -263,6 +287,8 @@ section { position: relative; }
   position: absolute; width: 58%; right: -4%; bottom: 0;
   box-shadow: 0 30px 70px rgba(0, 0, 0, 0.6), 0 0 0 1px rgba(242, 178, 72, 0.4);
 }
+/* second picture bottom left instead of bottom right, when the right corner of the first one matters */
+.shot-pair.pair-left .shot:nth-child(2) { right: auto; left: -4%; }
 .feature-copy h2 { font-size: clamp(38px, 5vw, 64px); }
 .feature-copy .lead { margin: 18px 0 0; }
 .ticks { list-style: none; padding: 0; margin: 26px 0 0; display: grid; gap: 12px; }
@@ -275,6 +301,7 @@ section { position: relative; }
   .feature, .feature.flip { grid-template-columns: 1fr; }
   .feature.flip .feature-media { order: 0; }
   .shot-pair .shot:nth-child(2) { right: 0; }
+  .shot-pair.pair-left .shot:nth-child(2) { left: 0; }
 }
 
 /* Banner with full-bleed photo */
@@ -377,6 +404,14 @@ section { position: relative; }
               linear-gradient(0deg, var(--bg) 0%, rgba(12, 26, 19, 0) 30%), linear-gradient(180deg, var(--bg) 0%, rgba(12, 26, 19, 0) 30%);
 }
 
+/* Final call without a photo: a low sun behind the words */
+.final.final-plain { padding: clamp(90px, 13vw, 170px) 0; }
+.final.final-plain::after {
+  background:
+    radial-gradient(ellipse 55% 60% at 50% 46%, rgba(242, 178, 72, 0.16) 0%, rgba(242, 178, 72, 0) 70%),
+    linear-gradient(180deg, var(--bg) 0%, var(--bg-2) 50%, var(--bg) 100%);
+}
+
 /* Footer */
 .site-footer { border-top: 1px solid var(--line); background: #08130d; padding: 56px 0 40px; font-size: 15px; color: var(--muted); }
 .footer-grid { display: grid; grid-template-columns: 1.4fr 1fr 1fr; gap: 32px; }
@@ -401,6 +436,13 @@ section { position: relative; }
   content: ""; position: absolute; inset: 0; z-index: -1;
   background: linear-gradient(0deg, var(--bg) 0%, rgba(12, 26, 19, 0.7) 60%, rgba(12, 26, 19, 0.55) 100%);
 }
+/* header without a photo: the same low sun as the home page */
+.doc-hero.is-plain {
+  background:
+    radial-gradient(ellipse 55% 90% at 82% 20%, rgba(242, 178, 72, 0.16) 0%, rgba(242, 178, 72, 0) 70%),
+    linear-gradient(180deg, #16291e 0%, var(--bg) 100%);
+}
+.doc-hero.is-plain::after { display: none; }
 .doc-hero .wrap { max-width: 780px; }
 .doc-hero h1 { font-size: clamp(48px, 9vw, 96px); }
 .doc-hero .lead { margin-top: 18px; }

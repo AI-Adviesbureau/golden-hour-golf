@@ -3,8 +3,8 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-  <title>Golden Hour Golf: tour golf in autumn light for iPhone</title>
-  <meta name="description" content="Golden Hour Golf is a realistic golf game for iPhone: 18 holes of Autumn Ridge in low golden light, a long career, tournaments with a live leaderboard, TV-style presentation and a one-swipe swing. No ads, no tracking.">
+  <title>Golden Hour Golf: a golfer's life, a story game for iPhone</title>
+  <meta name="description" content="Golden Hour Golf is a story game for iPhone: the life of a golfer, and you are the one who plays it. Part one is the club years, from your first bucket of balls at nine to your last junior season at fifteen. No ads, no in-app purchases.">
   <link rel="canonical" href="https://ai-adviesbureau.github.io/golden-hour-golf/">
   <meta name="theme-color" content="#0c1a13">
   <meta name="apple-itunes-app" content="app-id=6820908266">
@@ -14,21 +14,20 @@
   <link rel="manifest" href="site.webmanifest">
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="Golden Hour Golf">
-  <meta property="og:title" content="Golden Hour Golf: tour golf in autumn light">
-  <meta property="og:description" content="18 holes in low golden light, a career from club golfer to superstar, tournaments and matches with friends. A golf game for iPhone, made in the Netherlands.">
+  <meta property="og:title" content="Golden Hour Golf: the story of a golfer's life">
+  <meta property="og:description" content="You are nine, with Grandpa's old bag and one bucket of balls. Grow up at the club: save your pocket money, shop for clubs and take the bus to your first junior events.">
   <meta property="og:url" content="https://ai-adviesbureau.github.io/golden-hour-golf/">
-  <meta property="og:image" content="https://ai-adviesbureau.github.io/golden-hour-golf/assets/img/og-image.jpg">
+  <meta property="og:image" content="https://ai-adviesbureau.github.io/golden-hour-golf/assets/img/og-image-v5.jpg">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
-  <meta property="og:image:alt" content="A golfer in the follow-through on an autumn tee at sunrise, with the Golden Hour Golf title.">
+  <meta property="og:image:alt" content="A screen from the game: the golf club seen from above in autumn light, with flags for the driving range, the golf shop, the clubhouse, the first tee and the bus stop.">
   <meta property="og:locale" content="en_US">
   <meta property="og:locale:alternate" content="nl_NL">
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="Golden Hour Golf: tour golf in autumn light">
-  <meta name="twitter:description" content="18 holes in low golden light, a long career and live leaderboards. A golf game for iPhone.">
-  <meta name="twitter:image" content="https://ai-adviesbureau.github.io/golden-hour-golf/assets/img/og-image.jpg">
+  <meta name="twitter:title" content="Golden Hour Golf: the story of a golfer's life">
+  <meta name="twitter:description" content="You are nine, with Grandpa's old bag and one bucket of balls. A story game for iPhone: grow up at the golf club.">
+  <meta name="twitter:image" content="https://ai-adviesbureau.github.io/golden-hour-golf/assets/img/og-image-v5.jpg">
   <link rel="preload" href="assets/fonts/BigShouldersDisplay-ExtraBold.woff" as="font" type="font/woff" crossorigin>
-  <link rel="preload" href="assets/img/hero-poster.jpg" as="image">
   <link rel="stylesheet" href="assets/css/site.css">
   <script>
     document.documentElement.classList.add("js");
@@ -39,12 +38,12 @@
     "@context": "https://schema.org",
     "@type": "VideoGame",
     "name": "Golden Hour Golf",
-    "description": "A realistic golf game for iPhone on one fictional 18-hole course in autumn light, with career, tournaments and a one-swipe swing.",
-    "genre": ["Sports", "Simulation"],
+    "description": "A story game for iPhone in which you play the life of a golfer. Part one is the club years: from your first bucket of balls at nine to your last junior season at fifteen, on one fictional 18-hole course in autumn light.",
+    "genre": ["Sports", "Story game"],
     "gamePlatform": "iPhone",
     "operatingSystem": "iOS 17 or later",
     "applicationCategory": "GameApplication",
-    "inLanguage": ["en", "nl", "de", "fr", "es", "ja"],
+    "inLanguage": ["en", "nl", "de", "fr", "es", "it", "pt-BR", "sv", "da", "nb", "fi", "pl", "ru", "tr", "id", "vi", "th", "ja", "ko", "zh-Hans", "zh-Hant"],
     "image": "https://ai-adviesbureau.github.io/golden-hour-golf/assets/img/og-image.jpg",
     "url": "https://ai-adviesbureau.github.io/golden-hour-golf/",
     "author": { "@type": "Organization", "name": "AI Adviesbureau B.V.", "email": "info@ai-adviesbureau.nl", "address": { "@type": "PostalAddress", "addressCountry": "NL" } }
@@ -60,7 +59,7 @@
         <img src="assets/img/logo.png" alt="" width="36" height="36"><span class="brand-text">Golden Hour <span>Golf</span></span>
       </a>
       <ul class="nav-links">
-        <li><a href="#features" data-i18n="nav.features">Features</a></li>
+        <li><a href="#features" data-i18n="nav.features">The game</a></li>
         <li><a href="#screenshots" data-i18n="nav.shots">Screenshots</a></li>
         <li><a href="support.html" data-href-nl="support-nl.html" data-i18n="nav.support">Support</a></li>
       </ul>
@@ -72,214 +71,134 @@
   </header>
 
   <main id="main">
-    <!-- HERO -->
-    <section class="hero" aria-labelledby="hero-title">
-      <div class="hero-media" aria-hidden="true">
-        <video id="hero-video" muted loop playsinline preload="none" poster="assets/img/hero-poster.jpg" data-autoplay>
-          <source src="assets/video/hero.webm" type="video/webm">
-          <source src="assets/video/hero.mp4" type="video/mp4">
-        </video>
-      </div>
+    <!-- HERO: the opening scene, beside the real first screen of the story -->
+    <section class="hero hero-story" aria-labelledby="hero-title">
       <div class="wrap hero-inner">
-        <p class="eyebrow" data-i18n="hero.eyebrow">Autumn Ridge · 18 holes · iPhone</p>
-        <h1 id="hero-title"><span data-i18n="hero.t1">Golf at</span><br><span class="gold" data-i18n="hero.t2">Golden Hour</span></h1>
-        <hr class="rule">
-        <p class="lead" data-i18n="hero.lead">Tour golf in autumn light. 18 holes in low golden sun, a career from club golfer to superstar, tournaments on a full fictional tour and matches against your friends.</p>
-        <div class="cta-row">
-          <div data-store-cta>
-            <span class="store-btn is-soon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4 17h16M7 21h10M12 3v2M4.2 8.2l1.4 1.4M19.8 8.2l-1.4 1.4M7 17a5 5 0 0 1 10 0"/></svg><span><span class="small">Coming soon to the</span><span class="big">App Store</span></span></span>
+        <div class="hero-copy">
+          <p class="eyebrow" data-i18n="hero.eyebrow">Story game · A golfer's life · iPhone</p>
+          <h1 id="hero-title"><span data-i18n="hero.t1">It starts with</span><br><span class="gold" data-i18n="hero.t2">one bucket of balls</span></h1>
+          <hr class="rule">
+          <p class="lead" data-i18n="hero.lead">You are nine. It is Saturday, quarter to seven. Grandpa's old golf bag is in the hall, the iron is too long, and he has brought one bucket of balls.</p>
+          <div class="cta-row">
+            <div data-store-cta>
+              <span class="store-btn is-soon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4 17h16M7 21h10M12 3v2M4.2 8.2l1.4 1.4M19.8 8.2l-1.4 1.4M7 17a5 5 0 0 1 10 0"/></svg><span><span class="small">Coming soon to the</span><span class="big">App Store</span></span></span>
+            </div>
+            <a class="btn-ghost" href="#features" data-i18n="hero.more">See what's inside</a>
           </div>
-          <a class="btn-ghost" href="#features" data-i18n="hero.more">See what's inside</a>
+          <p class="cta-note" data-i18n="hero.note">For iPhone · No ads · No in-app purchases · No account</p>
         </div>
-        <p class="cta-note" data-i18n="hero.note">Free download · For iPhone · No ads, no tracking, no account</p>
-      </div>
-      <div class="hero-tools">
-        <button class="icon-btn" type="button" id="hero-toggle" aria-label="Pause background video" data-i18n-label="video.pause" hidden>
-          <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" class="i-pause"><rect x="6" y="5" width="4" height="14" rx="1"/><rect x="14" y="5" width="4" height="14" rx="1"/></svg>
-          <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" class="i-play" hidden><path d="M8 5.5v13a1 1 0 0 0 1.5.86l10.5-6.5a1 1 0 0 0 0-1.72L9.5 4.64A1 1 0 0 0 8 5.5z"/></svg>
-        </button>
+        <div class="hero-shot">
+          <div class="shot"><img data-shot="v5-range" src="assets/shots/en/v5-range-800.webp" srcset="assets/shots/en/v5-range-800.webp 800w, assets/shots/en/v5-range.webp 1600w" sizes="(max-width: 960px) 92vw, 640px" alt="The driving range at dawn. A nine-year-old stands on the mat with an iron, next to an old golf bag and a basket of balls. Flags mark three targets: between the poles, the red flag and the farthest flag." data-i18n-alt="alt.range" fetchpriority="high" width="1600" height="736"></div>
+        </div>
       </div>
     </section>
 
-    <!-- FACTS -->
+    <!-- KEY FIGURES -->
     <div class="facts">
       <ul class="wrap">
-        <li><strong data-i18n="f1.n">18 holes</strong><span data-i18n="f1.t">Par 71 on Autumn Ridge</span></li>
-        <li><strong data-i18n="f2.n">9 stages</strong><span data-i18n="f2.t">From club golfer to superstar</span></li>
-        <li><strong data-i18n="f3.n">Weekly</strong><span data-i18n="f3.t">Game Center challenge, same for everyone</span></li>
-        <li><strong data-i18n="f4.n">0 ads</strong><span data-i18n="f4.t">No tracking, no account, plays offline</span></li>
+        <li><strong data-i18n="f1.n">9 to 15</strong><span data-i18n="f1.t">Part one: the club years</span></li>
+        <li><strong data-i18n="f2.n">3 seasons</strong><span data-i18n="f2.t">Six junior events each</span></li>
+        <li><strong data-i18n="f3.n">6 holes</strong><span data-i18n="f3.t">Twelve children, one wooden board</span></li>
+        <li><strong data-i18n="f4.n">18 holes</strong><span data-i18n="f4.t">Autumn Ridge, in low autumn light</span></li>
       </ul>
     </div>
 
-    <!-- FEATURES -->
+    <!-- THE STORY -->
     <section class="section" id="features" aria-labelledby="features-title">
       <div class="wrap">
         <div class="section-head reveal">
-          <p class="eyebrow" data-i18n="feat.eyebrow">What's inside</p>
-          <h2 id="features-title"><span data-i18n="feat.t1">Real golf.</span> <span class="gold" data-i18n="feat.t2">Low sun.</span></h2>
-          <p class="lead" data-i18n="feat.lead">A golf game built for iPhone from the ground up, with honest ball physics, a course worth learning and the presentation of a Sunday broadcast.</p>
+          <p class="eyebrow" data-i18n="feat.eyebrow">Story game: a golfer's life</p>
+          <h2 id="features-title"><span data-i18n="feat.t1">A golfer's life.</span><br><span class="gold" data-i18n="feat.t2">You play it.</span></h2>
+          <p class="lead" data-i18n="feat.lead">Golden Hour Golf is the story of a golfer's life, and you are the one who plays it. Part one is the club years: from your first bucket of balls at nine to your last junior season at fifteen.</p>
         </div>
 
-        <article class="feature reveal" aria-labelledby="ft-course">
+        <article class="feature reveal" aria-labelledby="ft-club">
           <div class="feature-media">
-            <div class="shot"><img src="assets/img/course-800.webp" srcset="assets/img/course-800.webp 800w, assets/img/course.webp 1600w" sizes="(max-width: 860px) 92vw, 640px" alt="Aerial view down a striped fairway lined with orange and yellow autumn trees, low sun on the horizon." loading="lazy" width="1600" height="863"></div>
+            <div class="shot"><img data-shot="v5-club" src="assets/shots/en/v5-club-800.webp" srcset="assets/shots/en/v5-club-800.webp 800w, assets/shots/en/v5-club.webp 1600w" sizes="(max-width: 860px) 92vw, 640px" alt="The golf club seen from above in autumn light. Flags lead to the driving range, the golf shop, the clubhouse, the first tee and the bus stop. Alex is 13, has 38 euros in the savings jar and 82 energy." data-i18n-alt="alt.club" loading="lazy" width="1600" height="736"></div>
           </div>
           <div class="feature-copy">
-            <p class="eyebrow" data-i18n="c.eyebrow">Autumn Ridge</p>
-            <h2 id="ft-course"><span data-i18n="c.t1">18 holes of</span> <span class="gold" data-i18n="c.t2">autumn</span></h2>
-            <p class="lead" data-i18n="c.lead">A fictional parkland course built for this game: par 71, with a flyover before every new hole.</p>
+            <p class="eyebrow" data-i18n="c.eyebrow">The club</p>
+            <h2 id="ft-club"><span data-i18n="c.t1">Grow up</span> <span class="gold" data-i18n="c.t2">at the club</span></h2>
+            <p class="lead" data-i18n="c.lead">Hit your first bucket on the range with Grandpa. Then four years go by, and you are a member.</p>
             <ul class="ticks">
-              <li data-i18n="c.l1">Elevated tees, doglegs, a par 3 across a valley and lakes in play</li>
-              <li data-i18n="c.l2">Greens with tiers, ridges and false fronts that reward a good read</li>
-              <li data-i18n="c.l3">Low morning or late-afternoon sun, long shadows and woodland on every hole</li>
+              <li data-i18n="c.l1">The club is your menu: walk to the driving range, the golf shop, the clubhouse board, the first tee and the bus stop</li>
+              <li data-i18n="c.l2">Put one ball at the farthest flag to earn the invitation to your first junior event</li>
+              <li data-i18n="c.l3">You are a child. You hit shorter and less steady than a grown-up, and you grow a little every season</li>
             </ul>
           </div>
         </article>
 
-        <article class="feature flip reveal" aria-labelledby="ft-swing">
+        <article class="feature flip reveal" aria-labelledby="ft-jar">
           <div class="feature-media">
-            <div class="shot-pair">
-              <div class="shot"><img src="assets/img/drive-800.webp" srcset="assets/img/drive-800.webp 800w, assets/img/drive.webp 1600w" sizes="(max-width: 860px) 92vw, 640px" alt="A golfer in the follow-through of a drive, back-lit by the low sun." loading="lazy" width="1600" height="583"></div>
-              <div class="shot"><img src="assets/img/analysis-800.webp" alt="The shot analysis panel showing ball speed, launch, spin, carry and the swipe's tempo and face angle." loading="lazy" width="800" height="368"></div>
+            <div class="shot-pair pair-left">
+              <div class="shot"><img data-shot="v5-shop" src="assets/shots/en/v5-shop-800.webp" srcset="assets/shots/en/v5-shop-800.webp 800w, assets/shots/en/v5-shop.webp 1600w" sizes="(max-width: 860px) 92vw, 640px" alt="The golf shop: wooden shelves with clubs, balls, tees and clothing, each with a price tag. Two things are in the basket, 38 euros together." data-i18n-alt="alt.shop" loading="lazy" width="1600" height="736"></div>
+              <div class="shot"><img data-shot="v5-bus" src="assets/shots/en/v5-bus-800.webp" alt="The bus stop on an autumn morning, a child with a golf bag and the bus coming. A panel asks how you get there: by bike, by bus or with Grandpa, each with its price and the energy you arrive with." data-i18n-alt="alt.bus" loading="lazy" width="800" height="368"></div>
             </div>
           </div>
           <div class="feature-copy">
-            <p class="eyebrow" data-i18n="s.eyebrow">One-swipe swing</p>
-            <h2 id="ft-swing"><span data-i18n="s.t1">Know every</span> <span class="gold" data-i18n="s.t2">swing</span></h2>
-            <p class="lead" data-i18n="s.lead">Pull down for power, sweep up through the line to strike. Your tempo and face angle shape the shot.</p>
+            <p class="eyebrow" data-i18n="j.eyebrow">Money, travel and energy</p>
+            <h2 id="ft-jar"><span data-i18n="j.t1">A savings jar,</span> <span class="gold" data-i18n="j.t2">not a high score</span></h2>
+            <p class="lead" data-i18n="j.lead">Pocket money, prize vouchers, and evenings picking up range balls for the shop owner.</p>
             <ul class="ticks">
-              <li data-i18n="s.l1">Ball physics with spin, wind, lie and slope decide the flight, the bounce and the roll</li>
-              <li data-i18n="s.l2">A shot tracer follows every ball</li>
-              <li data-i18n="s.l3">After each shot: ball speed, launch, spin, carry, apex and what your swipe did</li>
+              <li data-i18n="j.l1">A golf shop you walk through: clubs, balls, clothing, shoes and tees. Fill a basket, pay at the counter, and notice the small difference on the course</li>
+              <li data-i18n="j.l2">Every event has an entry fee and a journey: by bike, by bus, or with Grandpa when he has the car. How you travel decides how rested you arrive</li>
+              <li data-i18n="j.l3">Energy: every hole you walk makes you a little more tired. At the halfway bench you choose: eat your sandwich, or clean your clubs</li>
+              <li data-i18n="j.l4">The money in the story is play money. It cannot be bought</li>
             </ul>
           </div>
         </article>
 
-        <article class="feature reveal" aria-labelledby="ft-short">
+        <article class="feature reveal" aria-labelledby="ft-events">
           <div class="feature-media">
-            <div class="shot-pair">
-              <div class="shot"><img src="assets/img/shortgame-800.webp" srcset="assets/img/shortgame-800.webp 800w, assets/img/shortgame.webp 1600w" sizes="(max-width: 860px) 92vw, 640px" alt="A pitch shot near the green with the technique strip, landing circle and roll-out line." loading="lazy" width="1600" height="736"></div>
-              <div class="shot"><img src="assets/img/putting-800.webp" alt="Reading a putt with the colour slope grid and the putt line." loading="lazy" width="800" height="368"></div>
+            <div class="shot-pair pair-left">
+              <div class="shot"><img data-shot="v5-bench" src="assets/shots/en/v5-bench-800.webp" srcset="assets/shots/en/v5-bench-800.webp 800w, assets/shots/en/v5-bench.webp 1600w" sizes="(max-width: 860px) 92vw, 640px" alt="The wooden scoreboard of the Opening Medal after hole 3. Alex is in third place of twelve. Halfway you choose: eat your sandwich, or clean your clubs." data-i18n-alt="alt.bench" loading="lazy" width="1600" height="736"></div>
+              <div class="shot"><img data-shot="v5-road" src="assets/shots/en/v5-road-800.webp" alt="A yardage book open at Part one: the club years. The road runs from the dream at nine to junior season 3 at fifteen. Junior season 2 is under way, 2 of 6 events played." data-i18n-alt="alt.road" loading="lazy" width="800" height="368"></div>
             </div>
           </div>
           <div class="feature-copy">
-            <p class="eyebrow" data-i18n="sg.eyebrow">Short game and putting</p>
-            <h2 id="ft-short"><span data-i18n="sg.t1">Land it.</span> <span class="gold" data-i18n="sg.t2">Read every break.</span></h2>
-            <p class="lead" data-i18n="sg.lead">Console-depth touch around the greens, made for a thumb.</p>
+            <p class="eyebrow" data-i18n="e.eyebrow">Junior events and seasons</p>
+            <h2 id="ft-events"><span data-i18n="e.t1">Your first</span> <span class="gold" data-i18n="e.t2">junior events</span></h2>
+            <p class="lead" data-i18n="e.lead">Six holes, twelve children, one wooden board, and a rival who has won it two years running.</p>
             <ul class="ticks">
-              <li data-i18n="sg.l1">Pick bump and run, chip, pitch, flop or splash, and see the landing circle and the roll-out before you swing</li>
-              <li data-i18n="sg.l2">Read greens with a colour slope map and grid, from a crouched read to overhead</li>
-              <li data-i18n="sg.l3">A real cup: balls drop, lip out and horseshoe around the rim</li>
-            </ul>
-          </div>
-        </article>
-      </div>
-    </section>
-
-    <!-- BANNER: TOURNAMENT -->
-    <section class="banner" aria-labelledby="ft-tour">
-      <img src="assets/img/tournament.webp" alt="" loading="lazy" width="1600" height="736">
-      <div class="wrap">
-        <div class="reveal">
-          <p class="eyebrow" data-i18n="t.eyebrow">Tournaments</p>
-          <h2 id="ft-tour"><span data-i18n="t.t1">Win it on</span> <span class="gold" data-i18n="t.t2">the 18th</span></h2>
-          <p class="lead" data-i18n="t.lead">Play events of one to four rounds against a field of fictional players. The live leaderboard moves as the field plays around you, with a cut, a playoff and prize money. Grandstands, TV towers and gallery ropes fill up for the final round.</p>
-        </div>
-      </div>
-    </section>
-
-    <section class="section" aria-label="Career, broadcast and challenges">
-      <div class="wrap">
-        <article class="feature flip reveal" aria-labelledby="ft-career">
-          <div class="feature-media">
-            <div class="shot-pair">
-              <div class="shot"><img src="assets/img/career-800.webp" srcset="assets/img/career-800.webp 800w, assets/img/career.webp 1600w" sizes="(max-width: 860px) 92vw, 640px" alt="The career journey: nine stages from Club Golfer to Superstar, with records and rivals." loading="lazy" width="1600" height="736"></div>
-              <div class="shot"><img src="assets/img/leaderboard-800.webp" alt="A live tournament leaderboard after round two, with the player in eighth place." loading="lazy" width="800" height="368"></div>
-            </div>
-          </div>
-          <div class="feature-copy">
-            <p class="eyebrow" data-i18n="cr.eyebrow">Career</p>
-            <h2 id="ft-career"><span data-i18n="cr.t1">From club golfer</span> <span class="gold" data-i18n="cr.t2">to superstar</span></h2>
-            <p class="lead" data-i18n="cr.lead">Create your golfer and start as a club golfer. Every step up is earned.</p>
-            <ul class="ticks">
-              <li data-i18n="cr.l1">Climb nine stages, from amateur golf and Tour School to the Golden Hour Tour, the majors and superstardom</li>
-              <li data-i18n="cr.l2">Earn prize money and train seven skills, from power to green reading</li>
-              <li data-i18n="cr.l3">Built for the long run: seasons, promotion, rivals, majors and milestones</li>
+              <li data-i18n="e.l1">Three junior seasons, six events each</li>
+              <li data-i18n="e.l2">An order of merit for the season. Win it and your name goes on the junior board</li>
+              <li data-i18n="e.l3">Grandpa's pencil notes in your yardage book, and a word from him after every round</li>
+              <li data-i18n="e.l4">Short films mark the turning points of the story. Everything in between is yours to play</li>
+              <li data-i18n="e.l5">Part one ends when the selectors of the region write your name down</li>
             </ul>
           </div>
         </article>
 
-        <article class="feature reveal" aria-labelledby="ft-tv">
+        <article class="feature flip reveal" aria-labelledby="ft-golf">
           <div class="feature-media">
-            <div class="shot"><img src="assets/img/holeout-800.webp" srcset="assets/img/holeout-800.webp 800w, assets/img/holeout.webp 1600w" sizes="(max-width: 860px) 92vw, 640px" alt="A cinematic hole-out shot of a green ringed by spectators and autumn trees, with an EAGLE lower third." loading="lazy" width="1600" height="736"></div>
+            <div class="shot"><img data-shot="v5-event" src="assets/shots/en/v5-event-800.webp" srcset="assets/shots/en/v5-event-800.webp 800w, assets/shots/en/v5-event.webp 1600w" sizes="(max-width: 860px) 92vw, 640px" alt="A junior event on Autumn Ridge: hole 1 of 6, a par 4. The second stroke, a 7-iron from the light rough, 85 metres to the pin, with autumn trees along the fairway." data-i18n-alt="alt.event" loading="lazy" width="1600" height="736"></div>
           </div>
           <div class="feature-copy">
-            <p class="eyebrow" data-i18n="tv.eyebrow">TV-style presentation</p>
-            <h2 id="ft-tv"><span data-i18n="tv.t1">Every hole-out</span> <span class="gold" data-i18n="tv.t2">on camera</span></h2>
-            <p class="lead" data-i18n="tv.lead">Broadcast camera angles, a commentary team and crowds that react to your shots.</p>
+            <p class="eyebrow" data-i18n="s.eyebrow">The golf</p>
+            <h2 id="ft-golf"><span data-i18n="s.t1">Real golf</span> <span class="gold" data-i18n="s.t2">underneath</span></h2>
+            <p class="lead" data-i18n="s.lead">One-swipe swing: pull down for power, sweep up to strike.</p>
             <ul class="ticks">
-              <li data-i18n="tv.l1">A cinematic flyover introduces each new hole; every hole-out gets its own shot</li>
-              <li data-i18n="tv.l2">Four fictional voices call the action: lead commentator, analyst, on-course reporter and marshal (in English)</li>
-              <li data-i18n="tv.l3">Tap to fast-forward the ball, double-tap to skip to the result</li>
+              <li data-i18n="s.l1">Ball flight with spin, wind, lie and slope, on greens with tiers and ridges</li>
+              <li data-i18n="s.l2">Putting by feel: a ghost ball shows where your pace will take it</li>
+              <li data-i18n="s.l3">Autumn Ridge: 18 fictional parkland holes in low autumn light, played in loops of six from the junior tees</li>
+              <li data-i18n="s.l4">Clean your clubs yourself, with a brush under your finger</li>
             </ul>
           </div>
         </article>
 
-        <article class="feature flip reveal" aria-labelledby="ft-gc">
+        <article class="feature reveal" aria-labelledby="ft-more">
           <div class="feature-media">
-            <div class="challenge-card" role="img" aria-label="Example of the weekly challenge page: conditions and a leaderboard with World, Friends and Around me tabs.">
-              <div class="challenge-top">
-                <span class="display" data-i18n="gc.card">Weekly challenge</span>
-                <span class="chip" data-i18n="gc.week">Week 42</span>
-              </div>
-              <div class="conds">
-                <div><small data-i18n="gc.format">Format</small><b data-i18n="gc.front">Front nine</b></div>
-                <div><small data-i18n="gc.wind">Wind</small><b>4 m/s</b></div>
-                <div><small data-i18n="gc.light">Light</small><b data-i18n="gc.morning">Morning</b></div>
-              </div>
-              <div class="tabs-mock" aria-hidden="true"><span data-i18n="gc.world">World</span><span data-i18n="gc.friends">Friends</span><span data-i18n="gc.around">Around me</span></div>
-              <table class="board" aria-hidden="true">
-                <tr><td>1</td><td>Player one</td><td>31</td></tr>
-                <tr><td>2</td><td>Player two</td><td>32</td></tr>
-                <tr class="me"><td>3</td><td data-i18n="gc.you">You</td><td>33</td></tr>
-                <tr><td>4</td><td>Player four</td><td>34</td></tr>
-              </table>
-              <p class="card-foot" data-i18n="gc.foot">Illustration. Scores and names are examples.</p>
-            </div>
+            <div class="shot"><img data-shot="v5-start" src="assets/shots/en/v5-start-800.webp" srcset="assets/shots/en/v5-start-800.webp 800w, assets/shots/en/v5-start.webp 1600w" sizes="(max-width: 860px) 92vw, 640px" alt="The main menu with four doors: Story, Free play, Multiplayer and Training." data-i18n-alt="alt.start" loading="lazy" width="1600" height="736"></div>
           </div>
           <div class="feature-copy">
-            <p class="eyebrow" data-i18n="gc.eyebrow">Game Center</p>
-            <h2 id="ft-gc"><span data-i18n="gc.t1">One round.</span> <span class="gold" data-i18n="gc.t2">The whole world.</span></h2>
-            <p class="lead" data-i18n="gc.lead">Every Monday a new weekly challenge: the same holes, wind and light for every player on Earth.</p>
+            <p class="eyebrow" data-i18n="m.eyebrow">More to play</p>
+            <h2 id="ft-more"><span data-i18n="m.t1">Story, training,</span> <span class="gold" data-i18n="m.t2">free play</span></h2>
+            <p class="lead" data-i18n="m.lead">And turn-based matches with friends.</p>
             <ul class="ticks">
-              <li data-i18n="gc.l1">One official round per week counts from the first tee; practise as often as you like</li>
-              <li data-i18n="gc.l2">Leaderboards for the week, your best front nine and your best 18, plus 21 achievements</li>
-              <li data-i18n="gc.l3">Works offline: scores wait on your iPhone and go to Game Center when you are back online</li>
-              <li data-i18n="gc.l4">Multiplayer: turn-based matches for 2 to 4 players with your Game Center friends, with their shots as ghost tracers</li>
-            </ul>
-          </div>
-        </article>
-
-        <article class="feature reveal" id="highlights" aria-labelledby="ft-share">
-          <div class="feature-media">
-            <div class="phone">
-              <video id="clip-video" muted loop playsinline preload="none" poster="assets/img/highlight-poster.jpg" data-autoplay aria-label="A vertical highlight clip: a chip-in from 22 metres on hole 12, in front of the gallery.">
-                <source src="assets/video/highlight-chipin.mp4" type="video/mp4">
-              </video>
-              <button class="icon-btn" type="button" id="clip-toggle" aria-label="Play highlight clip" data-i18n-label="video.playclip">
-                <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" class="i-pause" hidden><rect x="6" y="5" width="4" height="14" rx="1"/><rect x="14" y="5" width="4" height="14" rx="1"/></svg>
-                <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" class="i-play"><path d="M8 5.5v13a1 1 0 0 0 1.5.86l10.5-6.5a1 1 0 0 0 0-1.72L9.5 4.64A1 1 0 0 0 8 5.5z"/></svg>
-              </button>
-            </div>
-          </div>
-          <div class="feature-copy">
-            <p class="eyebrow" data-i18n="sh.eyebrow">Share your highlights</p>
-            <h2 id="ft-share"><span data-i18n="sh.t1">Hole-in-one?</span> <span class="gold" data-i18n="sh.t2">Show the world.</span></h2>
-            <p class="lead" data-i18n="sh.lead">After an ace, an eagle, a chip-in or a long putt, tap Share and the game cuts a short broadcast-style clip, rendered on your iPhone.</p>
-            <ul class="ticks">
-              <li data-i18n="sh.l1">6 to 10 seconds with tracer, green camera, cup camera and a lower third</li>
-              <li data-i18n="sh.l2">Vertical 9:16 for Stories, Reels and Shorts, or 16:9 landscape</li>
-              <li data-i18n="sh.l3">Shared only through the iOS share sheet, only when you choose to</li>
+              <li data-i18n="m.l1">Training: targets on the range, putting drills and trick shots, each with bronze, silver and gold. Grandpa pays a little for practice</li>
+              <li data-i18n="m.l2">Free play: any hole, a full round or a tournament on Autumn Ridge, and a new weekly challenge every Monday</li>
+              <li data-i18n="m.l3">Multiplayer: turn-based matches with friends through Game Center</li>
+              <li data-i18n="m.l4">Free play also has replays, and highlight clips you can share</li>
             </ul>
           </div>
         </article>
@@ -292,6 +211,7 @@
         <div class="section-head reveal">
           <p class="eyebrow" data-i18n="g.eyebrow">Screenshots</p>
           <h2 id="shots-title"><span data-i18n="g.t1">Straight from</span> <span class="gold" data-i18n="g.t2">the game</span></h2>
+          <p class="lead" data-i18n="g.lead">Real screens from the game. Nothing is retouched.</p>
         </div>
         <div class="gallery-controls">
           <button class="icon-btn" type="button" data-gallery="prev" aria-label="Previous screenshot" data-i18n-label="g.prev"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg></button>
@@ -299,47 +219,44 @@
         </div>
       </div>
       <div class="gallery">
-        <ul class="gallery-track" id="gallery" tabindex="0" aria-label="Screenshots, scroll sideways">
-          <li><button type="button"><img data-shot="01-hero-drive" src="assets/shots/en/01-hero-drive-800.webp" srcset="assets/shots/en/01-hero-drive-800.webp 800w, assets/shots/en/01-hero-drive.webp 1600w" sizes="(max-width: 760px) 86vw, 900px" alt="Golf at golden hour: a drive on hole 4 with the low sun in view." width="800" height="368" loading="lazy"></button></li>
-          <li><button type="button"><img data-shot="02-final-hole-crowd" src="assets/shots/en/02-final-hole-crowd-800.webp" srcset="assets/shots/en/02-final-hole-crowd-800.webp 800w, assets/shots/en/02-final-hole-crowd.webp 1600w" sizes="(max-width: 760px) 86vw, 900px" alt="Win it on the 18th: grandstands, a TV tower and galleries around the final green." width="800" height="368" loading="lazy"></button></li>
-          <li><button type="button"><img data-shot="03-shot-shaping" src="assets/shots/en/03-shot-shaping-800.webp" srcset="assets/shots/en/03-shot-shaping-800.webp 800w, assets/shots/en/03-shot-shaping.webp 1600w" sizes="(max-width: 760px) 86vw, 900px" alt="Shape every shot: the shape and spin tray with a draw and spin back selected." width="800" height="368" loading="lazy"></button></li>
-          <li><button type="button"><img data-shot="04-green-reading" src="assets/shots/en/04-green-reading-800.webp" srcset="assets/shots/en/04-green-reading-800.webp 800w, assets/shots/en/04-green-reading.webp 1600w" sizes="(max-width: 760px) 86vw, 900px" alt="Read every break: a putt with the slope grid and the putt preview." width="800" height="368" loading="lazy"></button></li>
-          <li><button type="button"><img data-shot="05-career" src="assets/shots/en/05-career-800.webp" srcset="assets/shots/en/05-career-800.webp 800w, assets/shots/en/05-career.webp 1600w" sizes="(max-width: 760px) 86vw, 900px" alt="From club golfer to superstar: the career journey with records and rivals." width="800" height="368" loading="lazy"></button></li>
-          <li><button type="button"><img data-shot="06-multiplayer" src="assets/shots/en/06-multiplayer-800.webp" srcset="assets/shots/en/06-multiplayer-800.webp 800w, assets/shots/en/06-multiplayer.webp 1600w" sizes="(max-width: 760px) 86vw, 900px" alt="Challenge your friends: watching an opponent's drive as a ghost tracer in a match." width="800" height="368" loading="lazy"></button></li>
-          <li><button type="button"><img data-shot="07-weekly-challenge" src="assets/shots/en/07-weekly-challenge-800.webp" srcset="assets/shots/en/07-weekly-challenge-800.webp 800w, assets/shots/en/07-weekly-challenge.webp 1600w" sizes="(max-width: 760px) 86vw, 900px" alt="One round, the whole world: the weekly challenge with its Game Center leaderboard." width="800" height="368" loading="lazy"></button></li>
-          <li><button type="button"><img data-shot="08-highlight-clips" src="assets/shots/en/08-highlight-clips-800.webp" srcset="assets/shots/en/08-highlight-clips-800.webp 800w, assets/shots/en/08-highlight-clips.webp 1600w" sizes="(max-width: 760px) 86vw, 900px" alt="Share your best shots: a vertical chip-in clip made by the game." width="800" height="368" loading="lazy"></button></li>
-          <li><button type="button"><img data-shot="09-replay" src="assets/shots/en/09-replay-800.webp" srcset="assets/shots/en/09-replay-800.webp 800w, assets/shots/en/09-replay.webp 1600w" sizes="(max-width: 760px) 86vw, 900px" alt="Watch it again: a cinematic replay of the ball flight over the fairway." width="800" height="368" loading="lazy"></button></li>
-          <li><button type="button"><img data-shot="10-languages" src="assets/shots/en/10-languages-800.webp" srcset="assets/shots/en/10-languages-800.webp 800w, assets/shots/en/10-languages.webp 1600w" sizes="(max-width: 760px) 86vw, 900px" alt="12 languages, zero ads." width="800" height="368" loading="lazy"></button></li>
+        <ul class="gallery-track" id="gallery" tabindex="0" aria-label="Screenshots, scroll sideways" data-i18n-label="g.track">
+          <li><button type="button"><img data-shot="v5-club" src="assets/shots/en/v5-club-800.webp" srcset="assets/shots/en/v5-club-800.webp 800w, assets/shots/en/v5-club.webp 1600w" sizes="(max-width: 760px) 86vw, 900px" alt="The golf club seen from above in autumn light. Flags lead to the driving range, the golf shop, the clubhouse, the first tee and the bus stop. Alex is 13, has 38 euros in the savings jar and 82 energy." data-i18n-alt="alt.club" width="800" height="368" loading="lazy"></button></li>
+          <li><button type="button"><img data-shot="v5-event" src="assets/shots/en/v5-event-800.webp" srcset="assets/shots/en/v5-event-800.webp 800w, assets/shots/en/v5-event.webp 1600w" sizes="(max-width: 760px) 86vw, 900px" alt="A junior event on Autumn Ridge: hole 1 of 6, a par 4. The second stroke, a 7-iron from the light rough, 85 metres to the pin, with autumn trees along the fairway." data-i18n-alt="alt.event" width="800" height="368" loading="lazy"></button></li>
+          <li><button type="button"><img data-shot="v5-shop" src="assets/shots/en/v5-shop-800.webp" srcset="assets/shots/en/v5-shop-800.webp 800w, assets/shots/en/v5-shop.webp 1600w" sizes="(max-width: 760px) 86vw, 900px" alt="The golf shop: wooden shelves with clubs, balls, tees and clothing, each with a price tag. Two things are in the basket, 38 euros together." data-i18n-alt="alt.shop" width="800" height="368" loading="lazy"></button></li>
+          <li><button type="button"><img data-shot="v5-bus" src="assets/shots/en/v5-bus-800.webp" srcset="assets/shots/en/v5-bus-800.webp 800w, assets/shots/en/v5-bus.webp 1600w" sizes="(max-width: 760px) 86vw, 900px" alt="The bus stop on an autumn morning, a child with a golf bag and the bus coming. A panel asks how you get there: by bike, by bus or with Grandpa, each with its price and the energy you arrive with." data-i18n-alt="alt.bus" width="800" height="368" loading="lazy"></button></li>
+          <li><button type="button"><img data-shot="v5-range" src="assets/shots/en/v5-range-800.webp" srcset="assets/shots/en/v5-range-800.webp 800w, assets/shots/en/v5-range.webp 1600w" sizes="(max-width: 760px) 86vw, 900px" alt="The driving range at dawn. A nine-year-old stands on the mat with an iron, next to an old golf bag and a basket of balls. Flags mark three targets: between the poles, the red flag and the farthest flag." data-i18n-alt="alt.range" width="800" height="368" loading="lazy"></button></li>
+          <li><button type="button"><img data-shot="v5-bench" src="assets/shots/en/v5-bench-800.webp" srcset="assets/shots/en/v5-bench-800.webp 800w, assets/shots/en/v5-bench.webp 1600w" sizes="(max-width: 760px) 86vw, 900px" alt="The wooden scoreboard of the Opening Medal after hole 3. Alex is in third place of twelve. Halfway you choose: eat your sandwich, or clean your clubs." data-i18n-alt="alt.bench" width="800" height="368" loading="lazy"></button></li>
+          <li><button type="button"><img data-shot="v5-road" src="assets/shots/en/v5-road-800.webp" srcset="assets/shots/en/v5-road-800.webp 800w, assets/shots/en/v5-road.webp 1600w" sizes="(max-width: 760px) 86vw, 900px" alt="A yardage book open at Part one: the club years. The road runs from the dream at nine to junior season 3 at fifteen. Junior season 2 is under way, 2 of 6 events played." data-i18n-alt="alt.road" width="800" height="368" loading="lazy"></button></li>
+          <li><button type="button"><img data-shot="v5-start" src="assets/shots/en/v5-start-800.webp" srcset="assets/shots/en/v5-start-800.webp 800w, assets/shots/en/v5-start.webp 1600w" sizes="(max-width: 760px) 86vw, 900px" alt="The main menu with four doors: Story, Free play, Multiplayer and Training." data-i18n-alt="alt.start" width="800" height="368" loading="lazy"></button></li>
         </ul>
       </div>
     </section>
 
-    <!-- SPECS -->
+    <!-- THE FACTS -->
     <section class="section" aria-labelledby="specs-title" style="padding-top:0">
       <div class="wrap">
         <div class="section-head reveal">
-          <p class="eyebrow" data-i18n="sp.eyebrow">Made for iPhone</p>
-          <h2 id="specs-title"><span data-i18n="sp.t1">Fair play,</span> <span class="gold" data-i18n="sp.t2">no strings</span></h2>
+          <p class="eyebrow" data-i18n="sp.eyebrow">The facts</p>
+          <h2 id="specs-title"><span data-i18n="sp.t1">No ads,</span> <span class="gold" data-i18n="sp.t2">no in-app purchases</span></h2>
         </div>
         <div class="specs">
-          <div class="spec reveal"><h3 data-i18n="sp.a.h">No ads, no tracking</h3><p data-i18n="sp.a.p">No ads, no account, no personal data. Only anonymous usage statistics, which you can switch off. Your progress stays on your iPhone.</p></div>
-          <div class="spec reveal"><h3 data-i18n="sp.b.h">Plays offline</h3><p data-i18n="sp.b.p">Quick play, career and tournaments work without a connection. Game Center catches up when you are back online.</p></div>
-          <div class="spec reveal"><h3 data-i18n="sp.c.h">Six languages</h3><p data-i18n="sp.c.p">English, Nederlands, Deutsch, Français, Español and 日本語. The commentary is in English.</p></div>
-          <div class="spec reveal"><h3 data-i18n="sp.d.h">Three ways to play</h3><p data-i18n="sp.d.p">Career, tournaments of one to four rounds, or quick play: 18 holes, 9 holes or a single hole.</p></div>
-          <div class="spec reveal"><h3 data-i18n="sp.e.h">Tuned per iPhone</h3><p data-i18n="sp.e.p">iOS 17 or later. The quality preset is picked for your chip; iPhone 13 or newer recommended.</p></div>
-          <div class="spec reveal"><h3 data-i18n="sp.f.h">Feel every shot</h3><p data-i18n="sp.f.p">Haptics at the top of the swing, at impact and in the cup, with sound made for each moment.</p></div>
+          <div class="spec reveal"><h3 data-i18n="sp.a.h">No ads</h3><p data-i18n="sp.a.p">There are no ads in the game.</p></div>
+          <div class="spec reveal"><h3 data-i18n="sp.b.h">No in-app purchases</h3><p data-i18n="sp.b.p">The money in the story is play money and cannot be bought.</p></div>
+          <div class="spec reveal"><h3 data-i18n="sp.c.h">No account needed</h3><p data-i18n="sp.c.p">You play without signing up. Multiplayer goes through Game Center.</p></div>
+          <div class="spec reveal"><h3 data-i18n="sp.d.h">The story plays offline</h3><p data-i18n="sp.d.p">You do not need a connection to play the story.</p></div>
+          <div class="spec reveal"><h3 data-i18n="sp.e.h">21 languages</h3><p data-i18n="sp.e.p">The game follows the language of your iPhone. You can also choose one in the settings.</p></div>
+          <div class="spec reveal"><h3 data-i18n="sp.f.h">For iPhone</h3><p data-i18n="sp.f.p">You need iOS 17 or later.</p></div>
         </div>
       </div>
     </section>
 
-    <!-- FINAL CTA -->
-    <section class="banner final" aria-labelledby="final-title">
-      <img class="banner-img" src="assets/img/grandstand.webp" alt="" loading="lazy" width="1600" height="736">
+    <!-- FINAL CALL -->
+    <section class="banner final final-plain" aria-labelledby="final-title">
       <div class="wrap">
         <div class="reveal">
-          <p class="eyebrow" data-i18n="end.eyebrow">Golden Hour Golf</p>
-          <h2 id="final-title"><span data-i18n="end.t1">Tee off at</span> <span class="gold" data-i18n="end.t2">golden hour</span></h2>
-          <p class="lead" data-i18n="end.lead">A free download for iPhone. Autumn Ridge is waiting.</p>
+          <p class="eyebrow" data-i18n="end.eyebrow">Part one: the club years</p>
+          <h2 id="final-title"><span data-i18n="end.t1">Saturday,</span> <span class="gold" data-i18n="end.t2">quarter to seven</span></h2>
+          <p class="lead" data-i18n="end.lead">The bag is in the hall. Grandpa has brought one bucket of balls.</p>
           <div class="cta-row">
             <div data-store-cta>
               <span class="store-btn is-soon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4 17h16M7 21h10M12 3v2M4.2 8.2l1.4 1.4M19.8 8.2l-1.4 1.4M7 17a5 5 0 0 1 10 0"/></svg><span><span class="small">Coming soon to the</span><span class="big">App Store</span></span></span>
@@ -358,7 +275,7 @@
             <img src="assets/img/app-icon-256.png" alt="" width="52" height="52" loading="lazy">
             <div><strong>Golden Hour Golf</strong><span data-i18n="ft.made">Made in the Netherlands by AI Adviesbureau</span></div>
           </div>
-          <p data-i18n="ft.fiction">All players, events and the course in Golden Hour Golf are fictional.</p>
+          <p data-i18n="ft.fiction">All people, events and the course in Golden Hour Golf are fictional.</p>
         </div>
         <div>
           <h2 data-i18n="ft.help">Help</h2>
@@ -371,9 +288,8 @@
         <div>
           <h2 data-i18n="ft.game">Game</h2>
           <ul>
-            <li><a href="#features" data-i18n="nav.features">Features</a></li>
+            <li><a href="#features" data-i18n="nav.features">The game</a></li>
             <li><a href="#screenshots" data-i18n="nav.shots">Screenshots</a></li>
-            <li><a href="#highlights" data-i18n="ft.share">Share your highlights</a></li>
           </ul>
         </div>
       </div>
